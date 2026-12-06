@@ -1,0 +1,14 @@
+docs/
+sample_datasets/
+imagenes
+Boceto.png
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+backend/*.pt
+backend/*.ts
+backend/requirements-local-3d.txt
+backend/scripts/
+backend/tests/
